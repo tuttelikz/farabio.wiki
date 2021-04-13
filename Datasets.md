@@ -1,6 +1,10 @@
-### `farabio.data.biodatasets`
+### Biomedical datasets
 
-#### `ChestXrayDataset`
+Several publicly available biomedical datasets which are retrieved from ISBI, MICCAI and Kaggle can be loaded from `farabio.data.biodatasets` module:
+
+### Examples
+
+* #### `ChestXrayDataset`
 
 [Kaggle Chest X-Ray Images competition](https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia) dataset to detect pneumonia.
 
@@ -14,7 +18,7 @@ train_dataset.visualize_dataset()
     <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/ChestXrayDataset.png" width="300"/>
 </p>
 
-#### `DSB18Dataset`
+* #### `DSB18Dataset`
 
 [Kaggle 2018 Data Science Bowl competition](https://www.kaggle.com/c/data-science-bowl-2018/overview) dataset for segmented nuclei images.
 
@@ -27,7 +31,7 @@ train_dataset.visualize_dataset(5)
     <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/DSB18Dataset.png" width="300"/>
 </p>
 
-#### `RetinopathyDataset`
+* #### `RetinopathyDataset`
 
 Retina images taken using fundus photography from [Kaggle APTOS 2019 Blindness Detection](https://www.kaggle.com/c/aptos2019-blindness-detection/data)
 
@@ -37,7 +41,7 @@ train_dataset = RetinopathyDataset(root=".", transform=None, download=True)
 train_dataset.visualize_dataset(9)
 ```
 
-#### `HistocancerDataset`
+* #### `HistocancerDataset`
 
 Histopathologic Cancer Detection from [Kaggle Histopathologic Cancer Detection](https://www.kaggle.com/c/histopathologic-cancer-detection/data)
 
