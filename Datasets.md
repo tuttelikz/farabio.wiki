@@ -44,7 +44,7 @@ train_dataset.visualize_dataset(9)
     <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/RetinopathyDataset.png" width="300"/>
 </p>
 
-* ##### [`HistocancerDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#farabio.data.biodatasets.HistocancerDataset)
+* ##### [`HistocancerDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#histocancerdataset-class)
 
 Histopathologic Cancer Detection from [Kaggle Histopathologic Cancer Detection](https://www.kaggle.com/c/histopathologic-cancer-detection/data)
 
