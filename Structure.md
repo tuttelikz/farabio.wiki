@@ -1,4 +1,3 @@
-## Structure
 farabio package has 4 modules:
 * `.core`: base trainer classes
 * `.data`: preprocessing, datasets
