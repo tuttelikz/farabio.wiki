@@ -4,7 +4,7 @@ Several publicly available biomedical datasets which are retrieved from ISBI, MI
 
 ### Examples
 
-* ##### [`ChestXrayDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#farabio.data.biodatasets.ChestXrayDataset)
+* ##### [`ChestXrayDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#chestxraydataset-class)
 
 [Kaggle Chest X-Ray Images competition](https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia) dataset to detect pneumonia.
 
@@ -18,7 +18,7 @@ train_dataset.visualize_dataset()
     <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/ChestXrayDataset.png" width="300"/>
 </p>
 
-* ##### [`DSB18Dataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#farabio.data.biodatasets.DSB18Dataset)
+* ##### [`DSB18Dataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#dsb18dataset-class)
 
 [Kaggle 2018 Data Science Bowl competition](https://www.kaggle.com/c/data-science-bowl-2018/overview) dataset for segmented nuclei images.
 
@@ -31,7 +31,7 @@ train_dataset.visualize_dataset(5)
     <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/DSB18Dataset.png" width="300"/>
 </p>
 
-* ##### [`RetinopathyDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#farabio.data.biodatasets.RetinopathyDataset)
+* ##### [`RetinopathyDataset`](https://farabio.readthedocs.io/en/latest/reference/data.biodatasets.html#retinopathydataset-class)
 
 Retina images taken using fundus photography from [Kaggle APTOS 2019 Blindness Detection](https://www.kaggle.com/c/aptos2019-blindness-detection/data)
 
