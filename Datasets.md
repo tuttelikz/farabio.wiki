@@ -40,6 +40,9 @@ from farabio.data.biodatasets import RetinopathyDataset
 train_dataset = RetinopathyDataset(root=".", transform=None, download=True)
 train_dataset.visualize_dataset(9)
 ```
+<p align="center" width="100%">
+    <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/RetinopathyDataset.png" width="300"/>
+</p>
 
 * #### `HistocancerDataset`
 
