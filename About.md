@@ -9,6 +9,6 @@ farabio package has 4 modules:
 * `.models`: architectures, trainers
 * `.utils`: log, visualization, helpers
 
-Every deep learning model trainer derives from the core module. Based on the type, it has either `ConvnetTrainer` or `GanTrainer` as its parent.
+Every deep learning model trainer derives from the core module. Based on the type, it has either `ConvnetTrainer` or `GanTrainer` as its parent.  
 <img src="https://github.com/tuttelikz/farabio/blob/main/docs/source/imgs/trainers-tree.png" width="600"/>  
 [farabio](https://github.com/tuttelikz/farabio) incorporates and modifies common deep learning models from open-source code released on GitHub (see the [docs](https://farabio.readthedocs.io/en/latest/))
